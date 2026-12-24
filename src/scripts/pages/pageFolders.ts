@@ -10,6 +10,9 @@ export const pagesRoot = path.join(process.cwd(), config.pagesRoot);
 
 const key = (crumbs: string[]) => crumbs.join(' > ');
 
+/** How many folders deep a path is */
+export const depth = (dir: string) => dir.split(path.sep).length;
+
 /** Ignore capitals and "And" when comparing names */
 export const loose = (name: string) =>
   name.replace(/And(?=[A-Z])/g, '').replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
@@ -32,9 +35,9 @@ export function learnFolders(leaves: NavLeaf[], routes: Map<string, IndexedRoute
     const page = routes.get(leaf.urlPath)?.pageFile;
     if (!page) continue;
 
+    // Skip pages that are nested differently than the menu. movePages.ts moves those.
     let dir = path.dirname(page);
-    const expected = path.dirname(derive(leaf).pageFsPath);
-    if (dir.split(path.sep).length !== expected.split(path.sep).length) continue;
+    if (depth(dir) !== depth(path.dirname(derive(leaf).pageFsPath))) continue;
 
     // Walk up from the page's group, but stop at the topic
     for (let n = leaf.crumbs.length - 1; n > 2; n--) {
