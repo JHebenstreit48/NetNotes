@@ -1,35 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import Overview from '@/navigation/individual/modularized/Certifications/DevOps/Jenkins/overview';
+import Jenkins from '@/navigation/individual/modularized/Certifications/DevOps/Jenkins/jenkins';
+
 const JenkinsNavigation: Subpage = {
-  name: "Jenkins",
+  name: 'Jenkins',
   subpages: [
-    {
-      name: "Overview",
-      subpages: [
-        {
-          name: "What is the CJE?",
-          path: "/certifications/devops/jenkins/overview"
-        },
-        {
-          name: "Skills Measured",
-          path: "/certifications/devops/jenkins/domains"
-        }
-      ]
-    },
-    {
-      name: "Jenkins in CI/CD",
-      subpages: [
-        {
-          name: "Pipeline Concepts",
-          path: "/certifications/devops/jenkins/pipelines"
-        },
-        {
-          name: "Declarative vs Scripted",
-          path: "/certifications/devops/jenkins/declarative-vs-scripted"
-        }
-      ]
-    }
-  ]
+    Overview,
+    Jenkins,
+  ],
 };
 
 export default JenkinsNavigation;

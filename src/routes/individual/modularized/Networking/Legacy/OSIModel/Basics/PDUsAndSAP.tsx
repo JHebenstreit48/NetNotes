@@ -6,11 +6,11 @@ const SAPSDUPCI = lazy(() => import('@/pages/mainTabs/Networking/Legacy/OSIModel
 
 const PDUsAndSAP: RouteObject[] = [
   {
-    path: '/coreconcepts/osimodel/basics/pdus-and-sap/pdu-names-by-layer',
+    path: '/networking/legacy/osi-model/basics/pdus-and-sap/pdu-names-by-layer',
     element: <PDUNamesByLayer />,
   },
   {
-    path: '/coreconcepts/osimodel/basics/pdus-and-sap/sap-sdu-pci',
+    path: '/networking/legacy/osi-model/basics/pdus-and-sap/sap-sdu-pci',
     element: <SAPSDUPCI />,
   },
 ];

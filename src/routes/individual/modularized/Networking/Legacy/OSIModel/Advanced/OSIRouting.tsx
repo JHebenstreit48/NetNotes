@@ -6,11 +6,11 @@ const ISIS = lazy(() => import('@/pages/mainTabs/Networking/Legacy/OSIModel/Adva
 
 const OSIRouting: RouteObject[] = [
   {
-    path: '/coreconcepts/osimodel/advanced/osi-routing-origins/es-is',
+    path: '/networking/legacy/osi-model/advanced/osi-routing-origins/es-is',
     element: <ESIS />,
   },
   {
-    path: '/coreconcepts/osimodel/advanced/osi-routing-origins/is-is-osi',
+    path: '/networking/legacy/osi-model/advanced/osi-routing-origins/is-is-osi',
     element: <ISIS />,
   },
 ];

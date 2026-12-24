@@ -6,11 +6,11 @@ const MigrateToSSH = lazy(() => import('@/pages/mainTabs/Networking/Legacy/Proto
 
 const Telnet: RouteObject[] = [
   {
-    path: '/networking/legacy/protocols-and-statuses/telnet/basics',
+    path: '/networking/legacy/protocols-and-statuses/basics/telnet/introduction',
     element: <TelnetBasics />,
   },
   {
-    path: '/networking/legacy/protocols-and-statuses/telnet/migrate-to-ssh',
+    path: '/networking/legacy/protocols-and-statuses/basics/telnet/migrate-to-ssh',
     element: <MigrateToSSH />,
   },
 ];

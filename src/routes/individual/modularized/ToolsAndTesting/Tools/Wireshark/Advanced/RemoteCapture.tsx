@@ -6,11 +6,11 @@ const RingBuffersAndPerformance = lazy(() => import('@/pages/mainTabs/ToolsAndTe
 
 const RemoteCapture: RouteObject[] = [
   {
-    path: '/wireshark/advanced/remote-capture/rpcap-and-sshdump',
+    path: '/tools-and-testing/tools/wireshark/advanced/remote-capture/rpcap-and-sshdump',
     element: <RpcapSshdump />,
   },
   {
-    path: '/wireshark/advanced/remote-capture/ring-buffers-and-performance',
+    path: '/tools-and-testing/tools/wireshark/advanced/remote-capture/ring-buffers-and-performance',
     element: <RingBuffersAndPerformance />,
   },
 ];

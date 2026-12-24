@@ -6,11 +6,11 @@ const DeviceConfigTabs = lazy(() => import('@/pages/mainTabs/ToolsAndTesting/Too
 
 const WorkspaceAndViews: RouteObject[] = [
   {
-    path: '/packettracer/basics/workspace-and-views/logical-vs-physical',
+    path: '/tools/cisco-packet-tracer/basics/workspace-and-views/logical-vs-physical',
     element: <LogicalVsPhysical />,
   },
   {
-    path: '/packettracer/basics/workspace-and-views/device-config-tabs',
+    path: '/tools/cisco-packet-tracer/basics/workspace-and-views/device-config-tabs',
     element: <DeviceConfigTabs />,
   },
 ];

@@ -6,11 +6,11 @@ const ExportImport = lazy(() => import('@/pages/mainTabs/ToolsAndTesting/Tools/C
 
 const TemplatesAndFiles: RouteObject[] = [
   {
-    path: '/packettracer/advanced/templates-and-files/custom-devices-and-defaults',
+    path: '/tools/cisco-packet-tracer/advanced/templates-and-files/custom-devices-and-defaults',
     element: <CustomDevicesAndDefaults />,
   },
   {
-    path: '/packettracer/advanced/templates-and-files/export-and-import',
+    path: '/tools/cisco-packet-tracer/advanced/templates-and-files/export-and-import',
     element: <ExportImport />,
   },
 ];

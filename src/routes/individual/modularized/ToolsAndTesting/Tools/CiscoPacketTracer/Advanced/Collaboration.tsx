@@ -6,11 +6,11 @@ const SharedProjects = lazy(() => import('@/pages/mainTabs/ToolsAndTesting/Tools
 
 const Collaboration: RouteObject[] = [
   {
-    path: '/packettracer/advanced/collaboration/multiuser-links',
+    path: '/tools/cisco-packet-tracer/advanced/collaboration/multiuser-links',
     element: <MultiuserLinks />,
   },
   {
-    path: '/packettracer/advanced/collaboration/shared-projects',
+    path: '/tools/cisco-packet-tracer/advanced/collaboration/shared-projects',
     element: <SharedProjects />,
   },
 ];

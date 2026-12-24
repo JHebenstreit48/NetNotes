@@ -1,35 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import SessionManagement from '@/navigation/individual/modularized/ToolsAndTesting/Tools/PuTTy/Advanced/sessionManagement';
+import SecurityAndSpecialCommands from '@/navigation/individual/modularized/ToolsAndTesting/Tools/PuTTy/Advanced/securityAndSpecialCommands';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Session Management",
-      subpages: [
-        {
-          name: "Scrollback & Terminal Settings",
-          path: "/tools-and-testing/tools/terminal-emulators/putty/advanced/session-management/scrollback-and-terminal-settings"
-        },
-        {
-          name: "Event Log",
-          path: "/tools-and-testing/tools/terminal-emulators/putty/advanced/session-management/event-log"
-        }
-      ]
-    },
-    {
-      name: "Security & Special Commands",
-      subpages: [
-        {
-          name: "Host Key Verification",
-          path: "/tools-and-testing/tools/terminal-emulators/putty/advanced/security-and-special-commands/host-key-verification"
-        },
-        {
-          name: "Special Commands",
-          path: "/tools-and-testing/tools/terminal-emulators/putty/advanced/security-and-special-commands/special-commands"
-        }
-      ]
-    }
-  ]
+    SessionManagement,
+    SecurityAndSpecialCommands,
+  ],
 };
 
 export default Advanced;

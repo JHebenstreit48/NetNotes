@@ -1,35 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import CKA from '@/navigation/individual/modularized/Certifications/DevOps/Kubernetes/cka';
+import CKAD from '@/navigation/individual/modularized/Certifications/DevOps/Kubernetes/ckad';
+
 const KubernetesNavigation: Subpage = {
-  name: "Kubernetes",
+  name: 'Kubernetes',
   subpages: [
-    {
-      name: "CKA – Kubernetes Administrator",
-      subpages: [
-        {
-          name: "CKA Overview",
-          path: "/certifications/devops/kubernetes/cka/overview"
-        },
-        {
-          name: "CKA Domains",
-          path: "/certifications/devops/kubernetes/cka/domains"
-        }
-      ]
-    },
-    {
-      name: "CKAD – App Developer",
-      subpages: [
-        {
-          name: "CKAD Overview",
-          path: "/certifications/devops/kubernetes/ckad/overview"
-        },
-        {
-          name: "CKAD Domains",
-          path: "/certifications/devops/kubernetes/ckad/domains"
-        }
-      ]
-    }
-  ]
+    CKA,
+    CKAD,
+  ],
 };
 
 export default KubernetesNavigation;

@@ -6,11 +6,11 @@ const DistanceVectorOps = lazy(() => import('@/pages/mainTabs/Networking/Legacy/
 
 const RIP: RouteObject[] = [
   {
-    path: '/networking/legacy/protocols-and-statuses/rip/overview',
+    path: '/networking/legacy/protocols-and-statuses/basics/rip/introduction',
     element: <RIPOverview />,
   },
   {
-    path: '/networking/legacy/protocols-and-statuses/rip/distance-vector-ops',
+    path: '/networking/legacy/protocols-and-statuses/basics/rip/distance-vector-ops',
     element: <DistanceVectorOps />,
   },
 ];

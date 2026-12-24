@@ -10,7 +10,7 @@ const NegotiationAndDuplex: RouteObject[] = [
     element: <SpeedDuplex />,
   },
   {
-    path: '/networking/tcp-ip-model/layers/network-access/advanced/physical/negotiation-and-duplex/auto-neg-and-auto-mdi-mdix',
+    path: '/networking/tcp-ip-model/layers/network-access/advanced/physical/negotiation-and-duplex/auto-negotiation',
     element: <AutoNegAndAutoMDIMDIX />,
   },
 ];

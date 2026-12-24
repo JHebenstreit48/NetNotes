@@ -7,6 +7,7 @@ const Layer2 = lazy(
 const MACAddressTable = lazy(
   () => import('@/pages/mainTabs/Networking/Switching/Basics/Fundamentals/MACAddressTable')
 );
+const CDPAndLLDP = lazy(() => import('@/pages/mainTabs/Networking/Switching/Basics/Fundamentals/cdpAndLLDP'));
 
 const Fundamentals: RouteObject[] = [
   {
@@ -16,6 +17,10 @@ const Fundamentals: RouteObject[] = [
   {
     path: '/networking/switching/basics/fundamentals/mac-address-table',
     element: <MACAddressTable />,
+  },
+  {
+    path: '/networking/switching/basics/fundamentals/cdp-and-lldp',
+    element: <CDPAndLLDP />,
   },
 ];
 

@@ -6,11 +6,11 @@ const CablingAndConsole = lazy(() => import('@/pages/mainTabs/ToolsAndTesting/To
 
 const DevicesAndCabling: RouteObject[] = [
   {
-    path: '/packettracer/basics/devices-and-cabling/palette-and-modules',
+    path: '/tools/cisco-packet-tracer/basics/devices-and-cabling/palette-and-modules',
     element: <PaletteAndModules />,
   },
   {
-    path: '/packettracer/basics/devices-and-cabling/cabling-and-console',
+    path: '/tools/cisco-packet-tracer/basics/devices-and-cabling/cabling-and-console',
     element: <CablingAndConsole />,
   },
 ];

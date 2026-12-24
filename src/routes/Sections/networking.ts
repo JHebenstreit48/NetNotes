@@ -7,6 +7,7 @@ import Wireless from "@routes/individual/FullRoutes/Networking/wireless";
 import Mobile from "@routes/individual/FullRoutes/Networking/mobile";
 import Cloud from "@routes/individual/FullRoutes/Networking/Cloud";
 import Legacy from "@routes/individual/FullRoutes/Networking/Legacy";
+import Servers from '@/routes/individual/FullRoutes/Networking/servers';
 
 const Networking: RouteObject[] = [
   ...Foundations,
@@ -16,6 +17,7 @@ const Networking: RouteObject[] = [
   ...Mobile,
   ...Cloud,
   ...Legacy,
+  ...Servers,
 ];
 
 export default Networking;

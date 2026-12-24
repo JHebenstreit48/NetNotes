@@ -6,11 +6,11 @@ const RequirementsAndSetup = lazy(() => import('@/pages/mainTabs/ToolsAndTesting
 
 const Install: RouteObject[] = [
   {
-    path: '/networking/legacy/protocols-and-statuses/gns3/basics/install/gns3-app-and-vm',
+    path: '/tools-and-testing/tools/gns3/basics/install/gns3-app-and-vm',
     element: <GNS3AppAndVM />,
   },
   {
-    path: '/networking/legacy/protocols-and-statuses/gns3/basics/install/requirements-and-setup',
+    path: '/tools-and-testing/tools/gns3/basics/install/requirements-and-setup',
     element: <RequirementsAndSetup />,
   },
 ];

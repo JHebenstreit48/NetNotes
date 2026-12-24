@@ -1,35 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import Telemetry from '@/navigation/individual/modularized/NetworkSecurity/ManagementMonitor/Advanced/telemetry';
+import SIEM from '@/navigation/individual/modularized/NetworkSecurity/ManagementMonitor/Advanced/siem';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Telemetry",
-      subpages: [
-        {
-          name: "NetFlow / IPFIX",
-          path: "/mgmt/advanced/telemetry/netflow-ipfix"
-        },
-        {
-          name: "Baselines & Thresholds",
-          path: "/mgmt/advanced/telemetry/baselines-thresholds"
-        }
-      ]
-    },
-    {
-      name: "SIEM Integration",
-      subpages: [
-        {
-          name: "Normalization & Parsing",
-          path: "/mgmt/advanced/siem/normalization-parsing"
-        },
-        {
-          name: "Alerting & Escalation",
-          path: "/mgmt/advanced/siem/alerting-escalation"
-        }
-      ]
-    }
-  ]
+    Telemetry,
+    SIEM,
+  ],
 };
 
 export default Advanced;

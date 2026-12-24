@@ -5,11 +5,11 @@ const TeamsAndZoom: Subpage = {
   subpages: [
     {
       name: 'SIP Gateways & Interop',
-      path: '/tools/softphones/clients/teams-zoom/sip-gateways',
+      path: '/voip/tools/softphones/clients/teams-zoom/sip-gateways',
     },
     {
       name: 'Call Quality, MOS & CAC',
-      path: '/tools/softphones/clients/teams-zoom/quality-mos-cac',
+      path: '/voip/tools/softphones/clients/teams-zoom/quality-mos-cac',
     },
   ],
 };

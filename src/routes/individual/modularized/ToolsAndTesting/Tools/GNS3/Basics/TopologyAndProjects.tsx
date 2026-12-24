@@ -6,11 +6,11 @@ const ProjectsAndSnapshots = lazy(() => import('@/pages/mainTabs/ToolsAndTesting
 
 const TopologyAndProjects: RouteObject[] = [
   {
-    path: '/networking/legacy/protocols-and-statuses/gns3/basics/topology-and-projects/nodes-and-links',
+    path: '/tools-and-testing/tools/gns3/basics/topology-and-projects/nodes-and-links',
     element: <NodesAndLinks />,
   },
   {
-    path: '/networking/legacy/protocols-and-statuses/gns3/basics/topology-and-projects/projects-and-snapshots',
+    path: '/tools-and-testing/tools/gns3/basics/topology-and-projects/projects-and-snapshots',
     element: <ProjectsAndSnapshots />,
   },
 ];

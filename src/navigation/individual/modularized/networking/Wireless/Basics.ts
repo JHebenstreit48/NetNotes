@@ -1,61 +1,18 @@
 import type { Subpage } from '@/types/navigation';
 
+import Eight0211Fundamentals from '@/navigation/individual/modularized/networking/Wireless/Basics/eight0211Fundamentals';
+import Architecture from '@/navigation/individual/modularized/networking/Wireless/Basics/architecture';
+import Association from '@/navigation/individual/modularized/networking/Wireless/Basics/association';
+import Troubleshooting from '@/navigation/individual/modularized/networking/Wireless/Basics/troubleshooting';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "802.11 Fundamentals",
-      subpages: [
-        {
-          name: "Wireless Standards",
-          path: "/networking/wireless/basics/80211/wireless-standards"
-        },
-        {
-          name: "Frequencies & Channels",
-          path: "/networking/wireless/basics/80211/frequencies-and-channels"
-        }
-      ]
-    },
-    {
-      name: "WLAN Architecture",
-      subpages: [
-        {
-          name: "BSS/ESS/SSID",
-          path: "/networking/wireless/basics/architecture/bss-ess-ssid"
-        },
-        {
-          name: "AP Modes (Local/Flex)",
-          path: "/networking/wireless/basics/architecture/ap-modes"
-        }
-      ]
-    },
-    {
-      name: "Association",
-      subpages: [
-        {
-          name: "Discovery & Join",
-          path: "/networking/wireless/basics/association/discovery-and-join"
-        },
-        {
-          name: "DHCP & DNS Workflow",
-          path: "/networking/wireless/basics/association/dhcp-and-dns-workflow"
-        }
-      ]
-    },
-    {
-      name: "Troubleshooting",
-      subpages: [
-        {
-          name: "Wireless Troubleshooting",
-          path: "/networking/wireless/basics/troubleshooting/wireless-troubleshooting"
-        },
-        {
-          name: "Common Issues & Fixes",
-          path: "/networking/wireless/basics/troubleshooting/common-issues-and-fixes"
-        }
-      ]
-    }
-  ]
+    Eight0211Fundamentals,
+    Architecture,
+    Association,
+    Troubleshooting,
+  ],
 };
 
 export default Basics;

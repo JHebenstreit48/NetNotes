@@ -1,60 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import Overview from '@/navigation/individual/modularized/NetworkSecurity/ACLs/Basics/overview';
+import Standard from '@/navigation/individual/modularized/NetworkSecurity/ACLs/Basics/standard';
+import WildcardMasks from '@/navigation/individual/modularized/NetworkSecurity/ACLs/Basics/wildcardMasks';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Overview",
-      subpages: [
-        {
-          name: "Fundamentals",
-          path: "/acls/basics/overview/fundamentals"
-        },
-        {
-          name: "Processing & Rule Order",
-          path: "/acls/basics/overview/processing"
-        },
-        {
-          name: "Named vs Numbered",
-          path: "/acls/basics/overview/named-vs-numbered"
-        }
-      ]
-    },
-    {
-      name: "Standard ACLs",
-      subpages: [
-        {
-          name: "Basics",
-          path: "/acls/basics/standard/basics"
-        },
-        {
-          name: "Syntax",
-          path: "/acls/basics/standard/syntax"
-        },
-        {
-          name: "Placement",
-          path: "/acls/basics/standard/placement"
-        }
-      ]
-    },
-    {
-      name: "Wildcard Masks",
-      subpages: [
-        {
-          name: "Fundamentals",
-          path: "/acls/basics/wildcards/fundamentals"
-        },
-        {
-          name: "Wildcard vs Subnet Mask",
-          path: "/acls/basics/wildcards/vs-subnet-mask"
-        },
-        {
-          name: "Calculation",
-          path: "/acls/basics/wildcards/calculation"
-        }
-      ]
-    }
-  ]
+    Overview,
+    Standard,
+    WildcardMasks,
+  ],
 };
 
 export default Basics;

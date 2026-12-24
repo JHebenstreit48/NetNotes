@@ -1,35 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import Segmentation from '@/navigation/individual/modularized/NetworkSecurity/SegmentZeroTrust/Basics/segmentation';
+import ZeroTrust from '@/navigation/individual/modularized/NetworkSecurity/SegmentZeroTrust/Basics/zeroTrust';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Segmentation",
-      subpages: [
-        {
-          name: "VLANs vs VRFs",
-          path: "/segmentation/basics/segmentation/vlans-vs-vrfs"
-        },
-        {
-          name: "North–South vs East–West",
-          path: "/segmentation/basics/segmentation/ns-vs-ew"
-        }
-      ]
-    },
-    {
-      name: "Zero Trust",
-      subpages: [
-        {
-          name: "Principles",
-          path: "/segmentation/basics/zero-trust/principles"
-        },
-        {
-          name: "Identity & Microperimeters",
-          path: "/segmentation/basics/zero-trust/identity-microperimeters"
-        }
-      ]
-    }
-  ]
+    Segmentation,
+    ZeroTrust,
+  ],
 };
 
 export default Basics;

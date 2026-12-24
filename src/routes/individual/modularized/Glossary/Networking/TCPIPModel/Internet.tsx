@@ -3,6 +3,8 @@ import { RouteObject } from 'react-router-dom';
 
 const Basics = lazy(() => import('@/pages/mainTabs/Glossary/Networking/TCPIPModel/Internet/Basics'));
 const Addressing = lazy(() => import('@/pages/mainTabs/Glossary/Networking/TCPIPModel/Internet/Addressing'));
+const QoSAndFragmentation = lazy(() => import('@/pages/mainTabs/Glossary/Networking/TCPIPModel/Internet/qosAndFragmentation'));
+const Commands = lazy(() => import('@/pages/mainTabs/Glossary/Networking/TCPIPModel/Internet/commands'));
 
 const Internet: RouteObject[] = [
   {
@@ -18,9 +20,11 @@ const Internet: RouteObject[] = [
   },
   {
     path: '/glossary/networking/tcp-ip-model/internet/qos-and-fragmentation',
+    element: <QoSAndFragmentation />,
   },
   {
     path: '/glossary/networking/tcp-ip-model/internet/commands',
+    element: <Commands />,
   }
 ];
 

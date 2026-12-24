@@ -4,28 +4,17 @@ import Fundamentals from '@/navigation/individual/modularized/networking/Legacy/
 import PDUsAndSAP from '@/navigation/individual/modularized/networking/Legacy/OSIModel/Basics/PDUsAndSAP';
 import ServicePrimitives from '@/navigation/individual/modularized/networking/Legacy/OSIModel/Basics/ServicePrimitives';
 import Presentation from '@/navigation/individual/modularized/networking/Legacy/OSIModel/Basics/Presentation';
+import Session from '@/navigation/individual/modularized/networking/Legacy/OSIModel/Basics/session';
 
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
     Fundamentals,
     PDUsAndSAP,
     ServicePrimitives,
     Presentation,
-    {
-      name: "Session",
-      subpages: [
-        {
-          name: "Dialog & Tokens",
-          path: "/networking/legacy/osi-model/basics/session/dialog-and-tokens"
-        },
-        {
-          name: "Sync & Recovery",
-          path: "/networking/legacy/osi-model/basics/session/sync-and-recovery"
-        }
-      ]
-    }
-  ]
+    Session,
+  ],
 };
 
 export default Basics;

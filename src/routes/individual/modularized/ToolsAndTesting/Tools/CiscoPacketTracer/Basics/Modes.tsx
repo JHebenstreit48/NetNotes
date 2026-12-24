@@ -6,11 +6,11 @@ const EventListAndCustomPDU = lazy(() => import('@/pages/mainTabs/ToolsAndTestin
 
 const Modes: RouteObject[] = [
   {
-    path: '/packettracer/basics/modes/realtime-vs-simulation',
+    path: '/tools/cisco-packet-tracer/basics/modes/realtime-vs-simulation',
     element: <RealtimeVsSimulation />,
   },
   {
-    path: '/packettracer/basics/modes/event-list-and-custom-pdu',
+    path: '/tools/cisco-packet-tracer/basics/modes/event-list-and-custom-pdu',
     element: <EventListAndCustomPDU />,
   },
 ];

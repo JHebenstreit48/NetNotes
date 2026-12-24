@@ -6,11 +6,11 @@ const TransferSyntax = lazy(() => import('@/pages/mainTabs/Networking/Legacy/OSI
 
 const Presentation: RouteObject[] = [
   {
-    path: '/coreconcepts/osimodel/basics/presentation/asn1-and-ber-der',
+    path: '/networking/legacy/osi-model/basics/presentation/asn1-and-ber-der',
     element: <ASN1AndBERDER />,
   },
   {
-    path: '/coreconcepts/osimodel/basics/presentation/transfer-syntax',
+    path: '/networking/legacy/osi-model/basics/presentation/transfer-syntax',
     element: <TransferSyntax />,
   },
 ];

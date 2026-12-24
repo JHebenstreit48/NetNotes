@@ -1,48 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import NGFW from '@/navigation/individual/modularized/NetworkSecurity/Firewalls/Advanced/ngfw';
+import Policy from '@/navigation/individual/modularized/NetworkSecurity/Firewalls/Advanced/policy';
+import HighAvailability from '@/navigation/individual/modularized/NetworkSecurity/Firewalls/Advanced/highAvailability';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "NGFW Features",
-      subpages: [
-        {
-          name: "App-ID / IPS / URL",
-          path: "/network-security/firewalls/advanced/ngfw/appid-ips-url"
-        },
-        {
-          name: "SSL/TLS Decryption",
-          path: "/network-security/firewalls/advanced/ngfw/ssl-tls-decryption"
-        }
-      ]
-    },
-    {
-      name: "Policy & Access Control",
-      subpages: [
-        {
-          name: "Rule Design & Order",
-          path: "/network-security/firewalls/advanced/policy/rule-design"
-        },
-        {
-          name: "Access Control Strategies",
-          path: "/network-security/firewalls/advanced/policy/access-control-strategies"
-        }
-      ]
-    },
-    {
-      name: "High Availability",
-      subpages: [
-        {
-          name: "Failover & Clustering",
-          path: "/network-security/firewalls/advanced/ha/failover-clustering"
-        },
-        {
-          name: "State Sync & Health",
-          path: "/network-security/firewalls/advanced/ha/state-sync-health"
-        }
-      ]
-    }
-  ]
+    NGFW,
+    Policy,
+    HighAvailability,
+  ],
 };
 
 export default Advanced;

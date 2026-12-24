@@ -1,4 +1,5 @@
 import { config } from "@/scripts/shared/config";
+import { spellLeadingNumber } from "@/scripts/shared/utils/numberWords";
 
 export function pascalize(raw: string): string {
   return raw
@@ -46,4 +47,33 @@ export function safeLazyVarName(parts: string[]): string {
 
 export function isGenericLeafName(name: string): boolean {
   return config.genericLeafNames.has(name);
+}
+
+/** Name used inside a file: "72-Hour Plan" -> "SeventyTwoHourPlan" */
+export function componentNameFor(raw: string): string {
+  return spellLeadingNumber(pascalize(raw)) || "Page";
+}
+
+/**
+ * Name for a NEW file or folder: lowercase for one word, otherwise camelCase.
+ * - "Troubleshooting" -> "troubleshooting"
+ * - "HA & Scale" -> "haAndScale"
+ * - "TLS/SRTP" -> "tlsSRTP"
+ */
+export function newFileNameFor(raw: string): string {
+  const name = componentNameFor(raw);
+
+  const words = raw
+    .replace(/\(.*?\)/g, "")
+    .replace(/IS-IS/g, "ISIS") // one protocol name, not two words
+    .replace(/&/g, " and ")
+    .split(/[^a-zA-Z0-9]+/)
+    .filter(Boolean);
+
+  if (words.length <= 1) return name.toLowerCase();
+
+  // A spelled-out number only needs its first letter changed: "seventyTwoHourPlan"
+  if (/^\d/.test(words[0])) return name.charAt(0).toLowerCase() + name.slice(1);
+
+  return words[0].toLowerCase() + name.slice(words[0].length);
 }

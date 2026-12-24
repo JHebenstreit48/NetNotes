@@ -1,35 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import SecurityLegacy from '@/navigation/individual/modularized/networking/Legacy/ProtocolsAndStatuses/Advanced/securityLegacy';
+import CompatAndInterop from '@/navigation/individual/modularized/networking/Legacy/ProtocolsAndStatuses/Advanced/compatAndInterop';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Security (Legacy)",
-      subpages: [
-        {
-          name: "Cleartext Risks",
-          path: "/networking/legacy/protocols-and-statuses/advanced/security-legacy/cleartext-risks"
-        },
-        {
-          name: "AAA & Banners",
-          path: "/networking/legacy/protocols-and-statuses/advanced/security-legacy/aaa-and-banners"
-        }
-      ]
-    },
-    {
-      name: "Compat & Interop",
-      subpages: [
-        {
-          name: "Gateways & Proxies",
-          path: "/networking/legacy/protocols-and-statuses/advanced/compat-and-interop/gateways-and-proxies"
-        },
-        {
-          name: "Legacy Clients Today",
-          path: "/networking/legacy/protocols-and-statuses/advanced/compat-and-interop/legacy-clients-today"
-        }
-      ]
-    }
-  ]
+    SecurityLegacy,
+    CompatAndInterop,
+  ],
 };
 
 export default Advanced;

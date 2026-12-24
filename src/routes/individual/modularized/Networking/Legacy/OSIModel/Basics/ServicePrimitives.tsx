@@ -6,11 +6,11 @@ const EncapsulationPath = lazy(() => import('@/pages/mainTabs/Networking/Legacy/
 
 const ServicePrimitives: RouteObject[] = [
   {
-    path: '/coreconcepts/osimodel/basics/service-primitives/req-ind-resp-conf',
+    path: '/networking/legacy/osi-model/basics/service-primitives/req-ind-resp-conf',
     element: <ReqIndRespConf />,
   },
   {
-    path: '/coreconcepts/osimodel/basics/service-primitives/encapsulation-path',
+    path: '/networking/legacy/osi-model/basics/service-primitives/encapsulation-path',
     element: <EncapsulationPath />,
   },
 ];

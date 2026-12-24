@@ -6,11 +6,11 @@ const CaptureFilters = lazy(() => import('@/pages/mainTabs/ToolsAndTesting/Tools
 
 const Filters: RouteObject[] = [
   {
-    path: '/wireshark/basics/filters/display',
+    path: '/tools-and-testing/tools/wireshark/basics/filters/display',
     element: <DisplayFilters />,
   },
   {
-    path: '/wireshark/basics/filters/capture',
+    path: '/tools-and-testing/tools/wireshark/basics/filters/capture',
     element: <CaptureFilters />,
   },
 ];

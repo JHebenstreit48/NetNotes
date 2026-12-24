@@ -6,11 +6,11 @@ const ISISPDUs = lazy(() => import('@/pages/mainTabs/Networking/Legacy/Protocols
 
 const RoutingLegacy: RouteObject[] = [
   {
-    path: '/networking/legacy/protocols-and-statuses/advanced/routing-legacy/rip-timers',
+    path: '/networking/legacy/protocols-and-statuses/basics/rip/timers',
     element: <RIPTimers />,
   },
   {
-    path: '/networking/legacy/protocols-and-statuses/advanced/routing-legacy/isis-pdus',
+    path: '/networking/legacy/protocols-and-statuses/basics/isis/pdus',
     element: <ISISPDUs />,
   },
 ];
