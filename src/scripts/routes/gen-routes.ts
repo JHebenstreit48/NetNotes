@@ -6,9 +6,11 @@ import { inScope } from '@/scripts/shared/utils/scope';
 import { flattenNav } from '@/scripts/shared/model/flattenNav';
 import { checkLinks } from '@/scripts/shared/model/linkStatus';
 import { buildRouteIndex } from '@/scripts/shared/index/routeIndex';
-import { relRoute } from '@/scripts/shared/index/routeChain';
 import { locateLinks } from '@/scripts/pages/pageFile';
 import { applyAddressFixes, planAddressFixes } from '@/scripts/routes/fixAddresses';
+import { applyRoutes, planRoutes } from '@/scripts/routes/createRoutes';
+import { applyConnections, planConnections } from '@/scripts/routes/connectRoutes';
+import { printPlan } from '@/scripts/routes/printPlan';
 
 function main() {
   const { within, dryRun } = parseArgs(process.argv.slice(2));
@@ -21,20 +23,25 @@ function main() {
   );
   const links = checkLinks(allLinks, routes).filter((l) => wanted.has(l.urlPath));
 
+  const noRoute = new Set(links.filter((l) => l.status === 'noRoute').map((l) => l.urlPath));
+
   const fixes = planAddressFixes(links, routes);
+  const newRoutes = planRoutes(allLinks, routes, noRoute);
 
-  let lastFile = '';
-  for (const { from, to, routeFile } of fixes) {
-    if (routeFile !== lastFile) console.log(`\n${relRoute(routeFile)}`);
-    console.log(`  ~ ${from}\n    to ${to}`);
-    lastFile = routeFile;
-  }
+  // Every route file these links need, including the ones about to be created
+  const existing = links.flatMap((l) => (l.routeFile && l.status !== 'noPage' ? [l.routeFile] : []));
+  const routeFiles = [...new Set([...existing, ...newRoutes.map((r) => r.routeFile)])];
+  const connections = planConnections(routeFiles);
 
-  console.log(`\nAddresses to update: ${fixes.length}`);
+  printPlan(fixes, newRoutes, connections);
   if (dryRun) return console.log('\nPreview only. Nothing was changed.');
 
   applyAddressFixes(fixes);
-  console.log(fixes.length ? '\nDone.' : '\nNothing needed to change.');
+  applyRoutes(newRoutes);
+  applyConnections(connections, routeFiles);
+
+  const changes = fixes.length + newRoutes.length + connections.length;
+  console.log(changes ? '\nDone.' : '\nNothing needed to change.');
 }
 
 main();

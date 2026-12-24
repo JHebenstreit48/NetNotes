@@ -2,6 +2,13 @@ export const config = {
   // Where the page files live
   pagesRoot: 'src/pages/mainTabs',
 
+  // Folder names that are not the same in every project
+  folders: {
+    navTopics: 'individual/Topics', // inside src/navigation
+    topicRoutes: 'individual/FullRoutes', // inside src/routes
+    tabRoutes: 'Sections', // inside src/routes
+  },
+
   // List of finished notes, published by the back end repo
   notesList: 'https://raw.githubusercontent.com/JHebenstreit48/NetNotes-API/main/sitemap.json',
 
