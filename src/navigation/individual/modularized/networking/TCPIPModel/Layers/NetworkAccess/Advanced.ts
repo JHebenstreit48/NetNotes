@@ -1,84 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import DataLink from '@/navigation/individual/modularized/networking/TCPIPModel/Layers/NetworkAccess/Advanced/dataLink';
+import Physical from '@/navigation/individual/modularized/networking/TCPIPModel/Layers/NetworkAccess/Advanced/physical';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Layer 2: Data Link",
-      subpages: [
-        {
-          name: "Checks & Errors",
-          subpages: [
-            {
-              name: "FCS/CRC",
-              path: "/networking/tcp-ip-model/layers/network-access/advanced/data-link/checks-and-errors/fcs-crc"
-            },
-            {
-              name: "Errors & Collisions",
-              path: "/networking/tcp-ip-model/layers/network-access/advanced/data-link/checks-and-errors/errors-and-collisions"
-            }
-          ]
-        },
-        {
-          name: "MTU & Framing",
-          subpages: [
-            {
-              name: "MTU & Path MTU",
-              path: "/networking/tcp-ip-model/layers/network-access/advanced/data-link/mtu-and-framing/mtu-and-path-mtu"
-            },
-            {
-              name: "Jumbo Frames",
-              path: "/networking/tcp-ip-model/layers/network-access/advanced/data-link/mtu-and-framing/jumbo-frames"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      name: "Layer 1: Physical",
-      subpages: [
-        {
-          name: "Encoding & Line Codes",
-          subpages: [
-            {
-              name: "NRZ/Manchester",
-              path: "/networking/tcp-ip-model/layers/network-access/advanced/physical/encoding-and-line-codes/nrz-manchester"
-            },
-            {
-              name: "8b/10b • 64b/66b",
-              path: "/networking/tcp-ip-model/layers/network-access/advanced/physical/encoding-and-line-codes/8b10b-64b66b"
-            }
-          ]
-        },
-        {
-          name: "Negotiation & Duplex",
-          subpages: [
-            {
-              name: "Speed/Duplex",
-              path: "/networking/tcp-ip-model/layers/network-access/advanced/physical/negotiation-and-duplex/speed-duplex"
-            },
-            {
-              name: "Auto-Negotiation",
-              path: "/networking/tcp-ip-model/layers/network-access/advanced/physical/negotiation-and-duplex/auto-negotiation"
-            }
-          ]
-        },
-        {
-          name: "Noise & Distance",
-          subpages: [
-            {
-              name: "Attenuation & Distance",
-              path: "/networking/tcp-ip-model/layers/network-access/advanced/physical/noise-and-distance/attenuation-and-distance"
-            },
-            {
-              name: "Crosstalk & EMI",
-              path: "/networking/tcp-ip-model/layers/network-access/advanced/physical/noise-and-distance/crosstalk-and-emi"
-            }
-          ]
-        }
-      ]
-    }
-  ]
+    DataLink,
+    Physical,
+  ],
 };
 
 export default Advanced;
