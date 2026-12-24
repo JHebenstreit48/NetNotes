@@ -58,15 +58,22 @@ export function componentNameFor(raw: string): string {
  * Name for a NEW file or folder: lowercase for one word, otherwise camelCase.
  * - "Troubleshooting" -> "troubleshooting"
  * - "HA & Scale" -> "haAndScale"
- * - "PBQs & Labs" -> "pbqsAndLabs"
+ * - "TLS/SRTP" -> "tlsSRTP"
  */
 export function newFileNameFor(raw: string): string {
   const name = componentNameFor(raw);
 
-  const isOneWord = !/[^a-zA-Z0-9]/.test(raw.replace(/\(.*?\)/g, "").trim());
-  if (isOneWord) return name.toLowerCase();
+  const words = raw
+    .replace(/\(.*?\)/g, "")
+    .replace(/IS-IS/g, "ISIS") // one protocol name, not two words
+    .replace(/&/g, " and ")
+    .split(/[^a-zA-Z0-9]+/)
+    .filter(Boolean);
 
-  // Lowercase the whole first acronym: PBQs, GNS3, IPv4, HA
-  const start = /^(?:IPv\d|[A-Z]{2,}s(?=[A-Z])|[A-Z]{2,}\d+|[A-Z]+(?=[A-Z][a-z]|$)|[A-Z])/;
-  return name.replace(start, (x) => x.toLowerCase());
+  if (words.length <= 1) return name.toLowerCase();
+
+  // A spelled-out number only needs its first letter changed: "seventyTwoHourPlan"
+  if (/^\d/.test(words[0])) return name.charAt(0).toLowerCase() + name.slice(1);
+
+  return words[0].toLowerCase() + name.slice(words[0].length);
 }
