@@ -7,15 +7,15 @@ const ProjectsAndSaves = lazy(() => import('@/pages/mainTabs/ToolsAndTesting/Too
 
 const Fundamentals: RouteObject[] = [
   {
-    path: '/networking/legacy/protocols-and-statuses/cisco-packet-tracer/basics/fundamentals/introduction',
+    path: '/tools/cisco-packet-tracer/basics/fundamentals/introduction',
     element: <Introduction />,
   },
   {
-    path: '/networking/legacy/protocols-and-statuses/cisco-packet-tracer/basics/fundamentals/install-and-interface',
+    path: '/tools/cisco-packet-tracer/basics/fundamentals/install-and-interface',
     element: <InstallAndInterface />,
   },
   {
-    path: '/networking/legacy/protocols-and-statuses/cisco-packet-tracer/basics/fundamentals/projects-and-saves',
+    path: '/tools/cisco-packet-tracer/basics/fundamentals/projects-and-saves',
     element: <ProjectsAndSaves />,
   },
 ];

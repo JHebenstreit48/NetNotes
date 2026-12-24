@@ -6,11 +6,11 @@ const GatewaysAndTranslate = lazy(() => import('@/pages/mainTabs/Networking/Lega
 
 const InterworkingAndMapping: RouteObject[] = [
   {
-    path: '/coreconcepts/osimodel/advanced/interworking-and-mapping/osi-to-tcpip-map',
+    path: '/networking/legacy/osi-model/advanced/interworking-and-mapping/osi-to-tcpip-map',
     element: <OSITCPIPMap />,
   },
   {
-    path: '/coreconcepts/osimodel/advanced/interworking-and-mapping/gateways-and-translate',
+    path: '/networking/legacy/osi-model/advanced/interworking-and-mapping/gateways-and-translate',
     element: <GatewaysAndTranslate />,
   },
 ];

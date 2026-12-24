@@ -6,11 +6,11 @@ const ExtcapAndTShark = lazy(() => import('@/pages/mainTabs/ToolsAndTesting/Tool
 
 const Customization: RouteObject[] = [
   {
-    path: '/wireshark/advanced/customization/columns-and-coloring',
+    path: '/tools-and-testing/tools/wireshark/advanced/customization/columns-and-coloring',
     element: <ColumnsAndColoring />,
   },
   {
-    path: '/wireshark/advanced/customization/extcap-and-tshark',
+    path: '/tools-and-testing/tools/wireshark/advanced/customization/extcap-and-tshark',
     element: <ExtcapAndTShark />,
   },
 ];

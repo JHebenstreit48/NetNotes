@@ -6,11 +6,11 @@ const TP3TP4 = lazy(() => import('@/pages/mainTabs/Networking/Legacy/OSIModel/Ad
 
 const TransportClasses: RouteObject[] = [
   {
-    path: '/coreconcepts/osimodel/advanced/transport-classes/tp0-tp2',
+    path: '/networking/legacy/osi-model/advanced/transport-classes/tp0-tp2',
     element: <TP0TP2 />,
   },
   {
-    path: '/coreconcepts/osimodel/advanced/transport-classes/tp3-tp4',
+    path: '/networking/legacy/osi-model/advanced/transport-classes/tp3-tp4',
     element: <TP3TP4 />,
   },
 ];

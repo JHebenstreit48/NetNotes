@@ -6,11 +6,11 @@ const StartupRunningFiles = lazy(() => import('@/pages/mainTabs/ToolsAndTesting/
 
 const ConfigurationBasics: RouteObject[] = [
   {
-    path: '/packettracer/basics/configuration-basics/cli-access',
+    path: '/tools/cisco-packet-tracer/basics/configuration-basics/cli-access',
     element: <CLIAccess />,
   },
   {
-    path: '/packettracer/basics/configuration-basics/startup-and-running-files',
+    path: '/tools/cisco-packet-tracer/basics/configuration-basics/startup-and-running-files',
     element: <StartupRunningFiles />,
   },
 ];

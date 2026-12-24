@@ -6,11 +6,11 @@ const GNS3RESTAPI = lazy(() => import('@/pages/mainTabs/ToolsAndTesting/Tools/GN
 
 const AutomationAndAPIs: RouteObject[] = [
   {
-    path: '/networking/legacy/protocols-and-statuses/gns3/advanced/automation-and-apis/startup-configs',
+    path: '/tools-and-testing/tools/gns3/advanced/automation-and-apis/startup-configs',
     element: <StartupConfigs />,
   },
   {
-    path: '/networking/legacy/protocols-and-statuses/gns3/advanced/automation-and-apis/gns3-rest-api',
+    path: '/tools-and-testing/tools/gns3/advanced/automation-and-apis/gns3-rest-api',
     element: <GNS3RESTAPI />,
   },
 ];

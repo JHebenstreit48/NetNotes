@@ -6,11 +6,11 @@ const GradingAndFeedback = lazy(() => import('@/pages/mainTabs/ToolsAndTesting/T
 
 const ActivitiesAndAssessment: RouteObject[] = [
   {
-    path: '/packettracer/advanced/activities-and-assessment/activity-wizard',
+    path: '/tools/cisco-packet-tracer/advanced/activities-and-assessment/activity-wizard',
     element: <ActivityWizard />,
   },
   {
-    path: '/packettracer/advanced/activities-and-assessment/grading-and-feedback',
+    path: '/tools/cisco-packet-tracer/advanced/activities-and-assessment/grading-and-feedback',
     element: <GradingAndFeedback />,
   },
 ];

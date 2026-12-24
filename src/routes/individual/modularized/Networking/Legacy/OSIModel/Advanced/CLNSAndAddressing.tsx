@@ -6,11 +6,11 @@ const CLNPHeaders = lazy(() => import('@/pages/mainTabs/Networking/Legacy/OSIMod
 
 const CLNSAndAddressing: RouteObject[] = [
   {
-    path: '/coreconcepts/osimodel/advanced/clns-and-addressing/nsap-structure',
+    path: '/networking/legacy/osi-model/advanced/clns-and-addressing/nsap-structure',
     element: <NSAPStructure />,
   },
   {
-    path: '/coreconcepts/osimodel/advanced/clns-and-addressing/clnp-headers',
+    path: '/networking/legacy/osi-model/advanced/clns-and-addressing/clnp-headers',
     element: <CLNPHeaders />,
   },
 ];

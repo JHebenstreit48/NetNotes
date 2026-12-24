@@ -6,11 +6,11 @@ const IOSvIOU = lazy(() => import('@/pages/mainTabs/ToolsAndTesting/Tools/GNS3/B
 
 const ImagesAndTemplates: RouteObject[] = [
   {
-    path: '/networking/legacy/protocols-and-statuses/gns3/basics/images-and-templates/appliances-and-import',
+    path: '/tools-and-testing/tools/gns3/basics/images-and-templates/appliances-and-import',
     element: <AppliancesAndImport />,
   },
   {
-    path: '/networking/legacy/protocols-and-statuses/gns3/basics/images-and-templates/iosv-iou-licensing',
+    path: '/tools-and-testing/tools/gns3/basics/images-and-templates/iosv-iou-licensing',
     element: <IOSvIOU />,
   },
 ];

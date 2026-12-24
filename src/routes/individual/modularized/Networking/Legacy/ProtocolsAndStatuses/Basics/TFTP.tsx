@@ -6,11 +6,11 @@ const UseCasesAndLimits = lazy(() => import('@/pages/mainTabs/Networking/Legacy/
 
 const TFTP: RouteObject[] = [
   {
-    path: '/networking/legacy/protocols-and-statuses/tftp/introduction',
+    path: '/networking/legacy/protocols-and-statuses/basics/tftp/introduction',
     element: <Introduction />,
   },
   {
-    path: '/networking/legacy/protocols-and-statuses/tftp/use-cases-and-limits',
+    path: '/networking/legacy/protocols-and-statuses/basics/tftp/use-cases-and-limits',
     element: <UseCasesAndLimits />,
   },
 ];

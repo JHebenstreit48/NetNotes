@@ -6,11 +6,11 @@ const IOGraphsAndStats = lazy(() => import('@/pages/mainTabs/ToolsAndTesting/Too
 
 const ViewsAndTools: RouteObject[] = [
   {
-    path: '/wireshark/basics/views-and-tools/packet-bytes-tree',
+    path: '/tools-and-testing/tools/wireshark/basics/views-and-tools/packet-bytes-tree',
     element: <PacketBytesTree />,
   },
   {
-    path: '/wireshark/basics/views-and-tools/io-graphs-and-stats',
+    path: '/tools-and-testing/tools/wireshark/basics/views-and-tools/io-graphs-and-stats',
     element: <IOGraphsAndStats />,
   },
 ];

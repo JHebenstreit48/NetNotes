@@ -6,11 +6,11 @@ const SyncAndRecovery = lazy(() => import('@/pages/mainTabs/Networking/Legacy/OS
 
 const Session: RouteObject[] = [
   {
-    path: '/coreconcepts/osimodel/basics/session/dialog-and-tokens',
+    path: '/networking/legacy/osi-model/basics/session/dialog-and-tokens',
     element: <DialogAndTokens />,
   },
   {
-    path: '/coreconcepts/osimodel/basics/session/sync-and-recovery',
+    path: '/networking/legacy/osi-model/basics/session/sync-and-recovery',
     element: <SyncAndRecovery />,
   },
 ];

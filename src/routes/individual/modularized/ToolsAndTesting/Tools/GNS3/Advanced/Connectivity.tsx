@@ -6,11 +6,11 @@ const HostInternetAccess = lazy(() => import('@/pages/mainTabs/ToolsAndTesting/T
 
 const Connectivity: RouteObject[] = [
   {
-    path: '/networking/legacy/protocols-and-statuses/gns3/advanced/connectivity/cloud-nat-bridging',
+    path: '/tools-and-testing/tools/gns3/advanced/connectivity/cloud-nat-bridging',
     element: <CloudNATBridging />,
   },
   {
-    path: '/networking/legacy/protocols-and-statuses/gns3/advanced/connectivity/host-and-internet-access',
+    path: '/tools-and-testing/tools/gns3/advanced/connectivity/host-and-internet-access',
     element: <HostInternetAccess />,
   },
 ];

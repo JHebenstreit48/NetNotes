@@ -6,11 +6,11 @@ const EventWorkflows = lazy(() => import('@/pages/mainTabs/ToolsAndTesting/Tools
 
 const SimulationAnalysis: RouteObject[] = [
   {
-    path: '/packettracer/advanced/simulation-analysis/protocol-inspectors',
+    path: '/tools/cisco-packet-tracer/advanced/simulation-analysis/protocol-inspectors',
     element: <ProtocolInspectors />,
   },
   {
-    path: '/packettracer/advanced/simulation-analysis/event-workflows',
+    path: '/tools/cisco-packet-tracer/advanced/simulation-analysis/event-workflows',
     element: <EventWorkflows />,
   },
 ];

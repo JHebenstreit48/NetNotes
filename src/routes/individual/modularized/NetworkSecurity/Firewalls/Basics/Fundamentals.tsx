@@ -15,7 +15,7 @@ const OPNsense: RouteObject[] = [
     element: <TypesOfFirewalls />,
   },
   {
-    path: '/network-security/firewalls/basics/fundamentals/how-firewalls-decide-rules',
+    path: '/network-security/firewalls/basics/fundamentals/rules-and-policies',
     element: <HowFirewallsDecideRules />,
   },
 ];

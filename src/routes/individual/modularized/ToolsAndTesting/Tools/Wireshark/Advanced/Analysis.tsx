@@ -6,11 +6,11 @@ const TLSKeysAndDecryption = lazy(() => import('@/pages/mainTabs/ToolsAndTesting
 
 const Analysis: RouteObject[] = [
   {
-    path: '/wireshark/advanced/analysis/follow-streams-and-rtt',
+    path: '/tools-and-testing/tools/wireshark/advanced/analysis/follow-streams-and-rtt',
     element: <FollowStreamsAndRTT />,
   },
   {
-    path: '/wireshark/advanced/analysis/tls-keys-and-decryption',
+    path: '/tools-and-testing/tools/wireshark/advanced/analysis/tls-keys-and-decryption',
     element: <TLSKeysAndDecryption />,
   },
 ];
