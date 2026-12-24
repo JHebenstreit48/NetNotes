@@ -33,7 +33,9 @@ async function main() {
   const waiting: string[] = [];
 
   for (const { leaf, pageFsPath, markdownFilePath } of links) {
-    if (!missing.has(leaf.urlPath) || !inScope(markdownFilePath, within)) continue;
+    // --within can use the menu's names or the real folder names
+    const isInScope = inScope(markdownFilePath, within) || inScope(rel(pageFsPath), within);
+    if (!missing.has(leaf.urlPath) || !isInScope) continue;
 
     const page = planPage(leaf, pageFsPath, notes);
     if (!page) continue;
