@@ -1,8 +1,8 @@
 import { lazy } from 'react';
 import { RouteObject } from 'react-router-dom';
 
-const CoreConcepts = lazy(() => import('@/pages/mainTabs/Glossary/Networking/TCPIPModel/NetworkAccess/Basics/DataLink/CoreConcepts'));
-const FramesAndAddressing = lazy(() => import('@/pages/mainTabs/Glossary/Networking/TCPIPModel/NetworkAccess/Basics/DataLink/FramesAndAddressing'));
+const CoreConcepts = lazy(() => import('@/pages/mainTabs/Glossary/Networking/TCPIPModel/NetworkAccess/dataLink/CoreConcepts'));
+const FramesAndAddressing = lazy(() => import('@/pages/mainTabs/Glossary/Networking/TCPIPModel/NetworkAccess/dataLink/FramesAndAddressing'));
 
 const DataLink: RouteObject[] = [
   {

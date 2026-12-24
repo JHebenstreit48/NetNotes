@@ -1,10 +1,10 @@
 import { lazy } from 'react';
 import { RouteObject } from 'react-router-dom';
 
-const Introduction = lazy(() => import('@/pages/mainTabs/Networking/TCPIPModel/Basics/Introduction'));
-const History = lazy(() => import('@/pages/mainTabs/Networking/TCPIPModel/Basics/History'));
-const ProtocolStack = lazy(() => import('@/pages/mainTabs/Networking/TCPIPModel/Basics/ProtocolStack'));
-const DecimalVsHexadecimal = lazy(() => import('@/pages/mainTabs/Networking/TCPIPModel/Basics/DecimalVsHexadecimal'));
+const Introduction = lazy(() => import('@/pages/mainTabs/Networking/TCPIPModel/Basics/fundamentals/Introduction'));
+const History = lazy(() => import('@/pages/mainTabs/Networking/TCPIPModel/Basics/fundamentals/History'));
+const ProtocolStack = lazy(() => import('@/pages/mainTabs/Networking/TCPIPModel/Basics/fundamentals/ProtocolStack'));
+const DecimalVsHexadecimal = lazy(() => import('@/pages/mainTabs/Networking/TCPIPModel/Basics/fundamentals/DecimalVsHexadecimal'));
 
 const Basics: RouteObject[] = [
   {
