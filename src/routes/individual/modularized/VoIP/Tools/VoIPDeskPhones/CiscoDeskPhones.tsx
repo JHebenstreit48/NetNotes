@@ -6,11 +6,11 @@ const ModelsDirectory = lazy(() => import('@/pages/mainTabs/VoIP/Tools/VoIPDeskP
 
 const CiscoDeskPhones: RouteObject[] = [
   {
-    path: '/tools/endpoints/deskphones/cisco/overview-families',
+    path: '/voip/tools/deskphones/cisco/overview-families',
     element: <OverviewAndFamilies />,
   },
   {
-    path: '/tools/endpoints/deskphones/cisco/models-directory',
+    path: '/voip/tools/deskphones/cisco/models-directory',
     element: <ModelsDirectory />,
   },
 ];

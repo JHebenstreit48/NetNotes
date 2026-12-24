@@ -5,11 +5,11 @@ const CiscoDeskPhones: Subpage = {
   subpages: [
     {
       name: 'Overview & Families (88xx/78xx)',
-      path: '/tools/endpoints/deskphones/cisco/overview-families',
+      path: '/voip/tools/deskphones/cisco/overview-families',
     },
     {
       name: 'Models Directory',
-      path: '/tools/endpoints/deskphones/cisco/models-directory',
+      path: '/voip/tools/deskphones/cisco/models-directory',
     },
   ],
 };

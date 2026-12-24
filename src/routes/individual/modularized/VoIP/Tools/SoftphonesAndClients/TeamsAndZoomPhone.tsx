@@ -6,11 +6,11 @@ const CallQualityMOSAndCAC = lazy(() => import('@/pages/mainTabs/VoIP/Tools/Soft
 
 const TeamsAndZoomPhone: RouteObject[] = [
   {
-    path: '/tools/softphones/clients/teams-zoom/sip-gateways',
+    path: '/voip/tools/softphones/clients/teams-zoom/sip-gateways',
     element: <SIPGatewaysAndInterop />,
   },
   {
-    path: '/tools/softphones/clients/teams-zoom/quality-mos-cac',
+    path: '/voip/tools/softphones/clients/teams-zoom/quality-mos-cac',
     element: <CallQualityMOSAndCAC />,
   },
 ];

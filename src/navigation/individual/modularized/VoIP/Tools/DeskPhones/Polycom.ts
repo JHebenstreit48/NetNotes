@@ -5,11 +5,11 @@ const PolycomDeskPhones: Subpage = {
   subpages: [
     {
       name: 'VVX/Trio Overview',
-      path: '/tools/endpoints/deskphones/polycom/vvx-trio-overview',
+      path: '/voip/tools/deskphones/polycom/vvx-trio-overview',
     },
     {
       name: 'Models Directory',
-      path: '/tools/endpoints/deskphones/polycom/models-directory',
+      path: '/voip/tools/deskphones/polycom/models-directory',
     },
   ],
 };

@@ -6,11 +6,11 @@ const ModelsDirectory = lazy(() => import('@/pages/mainTabs/VoIP/Tools/VoIPDeskP
 
 const AvayaDeskPhones: RouteObject[] = [
   {
-    path: '/tools/endpoints/deskphones/avaya/j-series-platforms',
+    path: '/voip/tools/deskphones/avaya/j-series-platforms',
     element: <JSeriesAndPlatforms />,
   },
   {
-    path: '/tools/endpoints/deskphones/avaya/models-directory',
+    path: '/voip/tools/deskphones/avaya/models-directory',
     element: <ModelsDirectory />,
   },
 ];

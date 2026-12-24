@@ -5,11 +5,11 @@ const AvayaDeskPhones: Subpage = {
   subpages: [
     {
       name: 'J-Series & Platforms (Aura, IP Office)',
-      path: '/tools/endpoints/deskphones/avaya/j-series-platforms',
+      path: '/voip/tools/deskphones/avaya/j-series-platforms',
     },
     {
       name: 'Models Directory',
-      path: '/tools/endpoints/deskphones/avaya/models-directory',
+      path: '/voip/tools/deskphones/avaya/models-directory',
     },
   ],
 };

@@ -6,11 +6,11 @@ const ModelsDirectory = lazy(() => import('@/pages/mainTabs/VoIP/Tools/VoIPDeskP
 
 const PolycomDeskPhones: RouteObject[] = [
   {
-    path: '/tools/endpoints/deskphones/polycom/vvx-trio-overview',
+    path: '/voip/tools/deskphones/polycom/vvx-trio-overview',
     element: <VVXTrioOverview />,
   },
   {
-    path: '/tools/endpoints/deskphones/polycom/models-directory',
+    path: '/voip/tools/deskphones/polycom/models-directory',
     element: <ModelsDirectory />,
   },
 ];

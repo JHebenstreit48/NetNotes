@@ -5,11 +5,11 @@ const BriaAndLinphone: Subpage = {
   subpages: [
     {
       name: 'Provisioning & Profiles',
-      path: '/tools/softphones/clients/bria-linphone/provisioning',
+      path: '/voip/tools/softphones/clients/bria-linphone/provisioning',
     },
     {
       name: 'Troubleshooting (sngrep/Wireshark)',
-      path: '/tools/softphones/clients/bria-linphone/troubleshooting',
+      path: '/voip/tools/softphones/clients/bria-linphone/troubleshooting',
     },
   ],
 };

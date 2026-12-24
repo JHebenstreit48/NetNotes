@@ -6,11 +6,11 @@ const Troubleshooting = lazy(() => import('@/pages/mainTabs/VoIP/Tools/Softphone
 
 const BriaAndLinphone: RouteObject[] = [
   {
-    path: '/tools/softphones/clients/bria-linphone/provisioning',
+    path: '/voip/tools/softphones/clients/bria-linphone/provisioning',
     element: <ProvisioningAndProfiles />,
   },
   {
-    path: '/tools/softphones/clients/bria-linphone/troubleshooting',
+    path: '/voip/tools/softphones/clients/bria-linphone/troubleshooting',
     element: <Troubleshooting />,
   },
 ];
