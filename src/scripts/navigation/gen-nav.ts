@@ -1,12 +1,9 @@
-import path from 'node:path';
-
 import { parseArgs } from '@/scripts/shared/args';
 import { inScope } from '@/scripts/shared/utils/scope';
-import { allNavFiles, inlineGroups, navRoot, readNavFile } from '@/scripts/navigation/navFile';
+import { inlineGroups, readNavFile } from '@/scripts/navigation/navFile';
+import { allNavFiles, relNav, scopePath } from '@/scripts/navigation/navPaths';
 import { planSplit, type PlannedFile } from '@/scripts/navigation/planSplit';
 import { applyPlan } from '@/scripts/navigation/applyPlan';
-
-const rel = (file: string) => path.relative(navRoot, file).replace(/\\/g, '/');
 
 async function main() {
   const args = parseArgs(process.argv.slice(2));
@@ -14,12 +11,12 @@ async function main() {
   const skipped: string[] = [];
   let toSplit = 0;
 
-  for (const file of allNavFiles().filter((f) => inScope(rel(f), args.within))) {
+  for (const file of allNavFiles().filter((f) => inScope(scopePath(f), args.within))) {
     const nav = await readNavFile(file);
     if (!nav || !inlineGroups(nav).length) continue;
 
     if (nav.hasComments) {
-      skipped.push(`${rel(file)} (has comments that would be lost)`);
+      skipped.push(`${relNav(file)} (has comments that would be lost)`);
       continue;
     }
 
@@ -27,11 +24,11 @@ async function main() {
       planned.push(...planSplit(nav));
       toSplit++;
     } catch (error) {
-      skipped.push(`${rel(file)} (${(error as Error).message})`);
+      skipped.push(`${relNav(file)} (${(error as Error).message})`);
     }
   }
 
-  for (const p of planned) console.log(`${p.isNew ? '  + new   ' : '~ update  '} ${rel(p.file)}`);
+  for (const p of planned) console.log(`${p.isNew ? '  + new   ' : '~ update  '} ${relNav(p.file)}`);
   if (skipped.length) console.log('\nSkipped, please check by hand:');
   for (const s of skipped) console.log(`  ! ${s}`);
 

@@ -3,6 +3,7 @@ import path from 'node:path';
 
 import type { Subpage } from '@/types/navigation';
 import { importFor, type NavFile } from '@/scripts/navigation/navFile';
+import { childFolder } from '@/scripts/navigation/navPaths';
 import { nameGroup } from '@/scripts/navigation/groupNames';
 import { renderNavFile, type NavImport, type NavItem } from '@/scripts/navigation/renderNavFile';
 
@@ -23,10 +24,10 @@ function isInUse(file: string): boolean {
 
 /**
  * Plan the files for one group. Each group inside it gets its own file
- * in a folder named after this one, and is imported back in.
+ * one level down, and is imported back in.
  */
-function planGroup(file: string, constName: string, group: Subpage, nav?: NavFile): PlannedFile[] {
-  const folder = file.replace(/\.ts$/, '');
+function planGroup(file: string, constName: string, group: Subpage, nav: NavFile): PlannedFile[] {
+  const folder = childFolder(file, group);
   const used = new Set([constName, 'Subpage']);
   const imports: NavImport[] = [];
   const items: NavItem[] = [];
@@ -38,7 +39,7 @@ function planGroup(file: string, constName: string, group: Subpage, nav?: NavFil
       continue;
     }
 
-    const already = nav && importFor(nav, child);
+    const already = importFor(nav, child);
     if (already) {
       imports.push({ name: already.name, importPath: already.importPath });
       items.push({ importName: already.name });
@@ -46,7 +47,7 @@ function planGroup(file: string, constName: string, group: Subpage, nav?: NavFil
       continue;
     }
 
-    const { constName: childConst, fileName } = nameGroup(child, folder);
+    const { constName: childConst, fileName } = nameGroup(child, folder, nav);
     const childFile = path.join(folder, `${fileName}.ts`);
 
     // Never write over a finished file
@@ -58,7 +59,7 @@ function planGroup(file: string, constName: string, group: Subpage, nav?: NavFil
     used.add(importName);
     imports.push({ name: importName, importPath: toImportPath(childFile) });
     items.push({ importName });
-    children.push(...planGroup(childFile, childConst, child));
+    children.push(...planGroup(childFile, childConst, child, nav));
   }
 
   const content = renderNavFile({ constName, menuName: group.name, imports, items });

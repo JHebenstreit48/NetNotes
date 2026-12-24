@@ -23,7 +23,7 @@ function list(title: string, lines: string[]) {
 
 async function printNav(within?: string) {
   const nav = await checkNav(within);
-  const total = Object.values(nav).flat().length;
+  const total = [nav.split, nav.partly, nav.notSplit, nav.unfinished].flat().length;
 
   console.log('\nNAVIGATION');
   if (!total) return console.log('  No menu file with that name. It may still be inside its parent.');
@@ -32,6 +32,7 @@ async function printNav(within?: string) {
   list('Partly split', nav.partly);
   list('Not split yet', nav.notSplit);
   list('Empty or unfinished', nav.unfinished);
+  list('Not in the menu yet (nothing imports it)', nav.unused);
 }
 
 function printRoutes({ links, chains, breaks, mixed, empty }: ReturnType<typeof checkRoutes>) {
