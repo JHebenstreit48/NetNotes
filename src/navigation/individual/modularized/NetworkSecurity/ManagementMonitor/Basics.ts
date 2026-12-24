@@ -1,35 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import SecureAccess from '@/navigation/individual/modularized/NetworkSecurity/ManagementMonitor/Basics/secureAccess';
+import Logging from '@/navigation/individual/modularized/NetworkSecurity/ManagementMonitor/Basics/logging';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Secure Access",
-      subpages: [
-        {
-          name: "SSH",
-          path: "/mgmt/basics/secure-access/ssh"
-        },
-        {
-          name: "SNMPv3",
-          path: "/mgmt/basics/secure-access/snmpv3"
-        }
-      ]
-    },
-    {
-      name: "Logging",
-      subpages: [
-        {
-          name: "Syslog",
-          path: "/mgmt/basics/logging/syslog"
-        },
-        {
-          name: "Time & NTP",
-          path: "/mgmt/basics/logging/ntp"
-        }
-      ]
-    }
-  ]
+    SecureAccess,
+    Logging,
+  ],
 };
 
 export default Basics;

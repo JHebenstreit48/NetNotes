@@ -1,35 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import SourceValidation from '@/navigation/individual/modularized/NetworkSecurity/NetworkControls/Advanced/sourceValidation';
+import Eight021XOverview from '@/navigation/individual/modularized/NetworkSecurity/NetworkControls/Advanced/eight021XOverview';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Source Validation",
-      subpages: [
-        {
-          name: "IP Source Guard",
-          path: "/net-controls/advanced/source-validation/ip-source-guard"
-        },
-        {
-          name: "uRPF (Edge)",
-          path: "/net-controls/advanced/source-validation/urpf"
-        }
-      ]
-    },
-    {
-      name: "802.1X Overview",
-      subpages: [
-        {
-          name: "Supplicant ↔ Authenticator",
-          path: "/net-controls/advanced/8021x/supplicant-authenticator"
-        },
-        {
-          name: "Guest / Restricted VLANs",
-          path: "/net-controls/advanced/8021x/guest-restricted-vlans"
-        }
-      ]
-    }
-  ]
+    SourceValidation,
+    Eight021XOverview,
+  ],
 };
 
 export default Advanced;

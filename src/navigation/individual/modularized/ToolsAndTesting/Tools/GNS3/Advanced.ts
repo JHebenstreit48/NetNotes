@@ -1,61 +1,18 @@
 import type { Subpage } from '@/types/navigation';
 
+import ServersAndPerformance from '@/navigation/individual/modularized/ToolsAndTesting/Tools/GNS3/Advanced/serversAndPerformance';
+import Connectivity from '@/navigation/individual/modularized/ToolsAndTesting/Tools/GNS3/Advanced/connectivity';
+import ContainersAndVMs from '@/navigation/individual/modularized/ToolsAndTesting/Tools/GNS3/Advanced/containersAndVMs';
+import AutomationAndAPIs from '@/navigation/individual/modularized/ToolsAndTesting/Tools/GNS3/Advanced/automationAndAPIs';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Servers & Performance",
-      subpages: [
-        {
-          name: "Local/Remote Server",
-          path: "/tools-and-testing/tools/gns3/advanced/servers-and-performance/local-and-remote-server"
-        },
-        {
-          name: "Tuning & Resources",
-          path: "/tools-and-testing/tools/gns3/advanced/servers-and-performance/tuning-and-resources"
-        }
-      ]
-    },
-    {
-      name: "Connectivity",
-      subpages: [
-        {
-          name: "Cloud/NAT/Bridging",
-          path: "/tools-and-testing/tools/gns3/advanced/connectivity/cloud-nat-bridging"
-        },
-        {
-          name: "Host/Internet Access",
-          path: "/tools-and-testing/tools/gns3/advanced/connectivity/host-and-internet-access"
-        }
-      ]
-    },
-    {
-      name: "Containers & VMs",
-      subpages: [
-        {
-          name: "Docker Integration",
-          path: "/tools-and-testing/tools/gns3/advanced/containers-and-vms/docker-integration"
-        },
-        {
-          name: "QEMU/KVM Tips",
-          path: "/tools-and-testing/tools/gns3/advanced/containers-and-vms/qemu-kvm-tips"
-        }
-      ]
-    },
-    {
-      name: "Automation & APIs",
-      subpages: [
-        {
-          name: "Startup Configs",
-          path: "/tools-and-testing/tools/gns3/advanced/automation-and-apis/startup-configs"
-        },
-        {
-          name: "GNS3 REST API",
-          path: "/tools-and-testing/tools/gns3/advanced/automation-and-apis/gns3-rest-api"
-        }
-      ]
-    }
-  ]
+    ServersAndPerformance,
+    Connectivity,
+    ContainersAndVMs,
+    AutomationAndAPIs,
+  ],
 };
 
 export default Advanced;

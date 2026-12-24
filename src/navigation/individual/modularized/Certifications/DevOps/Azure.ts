@@ -1,22 +1,12 @@
 import type { Subpage } from '@/types/navigation';
 
+import AZ400 from '@/navigation/individual/modularized/Certifications/DevOps/Azure/az400';
+
 const AzureDevOpsNavigation: Subpage = {
-  name: "Azure DevOps",
+  name: 'Azure DevOps',
   subpages: [
-    {
-      name: "AZ-400",
-      subpages: [
-        {
-          name: "Certification Overview",
-          path: "/certifications/devops/azuredevops/overview"
-        },
-        {
-          name: "Skills Measured",
-          path: "/certifications/devops/azuredevops/domains"
-        }
-      ]
-    }
-  ]
+    AZ400,
+  ],
 };
 
 export default AzureDevOpsNavigation;

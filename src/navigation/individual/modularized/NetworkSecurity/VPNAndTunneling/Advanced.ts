@@ -1,35 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import DMVPN from '@/navigation/individual/modularized/NetworkSecurity/VPNAndTunneling/Advanced/dmvpn';
+import SSLVPN from '@/navigation/individual/modularized/NetworkSecurity/VPNAndTunneling/Advanced/sslVPN';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "DMVPN",
-      subpages: [
-        {
-          name: "Design & Phases",
-          path: "/vpn/advanced/dmvpn/design-phases"
-        },
-        {
-          name: "Routing & Crypto",
-          path: "/vpn/advanced/dmvpn/routing-crypto"
-        }
-      ]
-    },
-    {
-      name: "SSL VPN",
-      subpages: [
-        {
-          name: "AnyConnect / Portal",
-          path: "/vpn/advanced/ssl-vpn/anyconnect-portal"
-        },
-        {
-          name: "Split-DNS & Bookmarks",
-          path: "/vpn/advanced/ssl-vpn/split-dns-bookmarks"
-        }
-      ]
-    }
-  ]
+    DMVPN,
+    SSLVPN,
+  ],
 };
 
 export default Advanced;

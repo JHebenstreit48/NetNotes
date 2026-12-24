@@ -1,48 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import AmazonConnect from '@/navigation/individual/modularized/VoIP/Platforms/Advanced/amazonConnect';
+import RingCentral from '@/navigation/individual/modularized/VoIP/Platforms/Advanced/ringcentral';
+import WebexCalling from '@/navigation/individual/modularized/VoIP/Platforms/Advanced/webexCalling';
+
 const Advanced: Subpage = {
   name: 'Advanced',
   subpages: [
-    {
-      name: 'Amazon Connect',
-      subpages: [
-        {
-          name: 'Overview',
-          path: '/voip/platforms/advanced/amazon-connect/overview'
-        },
-        {
-          name: 'Contact Flows & Routing',
-          path: '/voip/platforms/advanced/amazon-connect/contact-flows'
-        }
-      ]
-    },
-    {
-      name: 'RingCentral',
-      subpages: [
-        {
-          name: 'Overview',
-          path: '/voip/platforms/advanced/ringcentral/overview'
-        },
-        {
-          name: 'Routing & Integrations',
-          path: '/voip/platforms/advanced/ringcentral/routing-integrations'
-        }
-      ]
-    },
-    {
-      name: 'Webex Calling',
-      subpages: [
-        {
-          name: 'Overview',
-          path: '/voip/platforms/advanced/webex-calling/overview'
-        },
-        {
-          name: 'Provisioning & Numbers',
-          path: '/voip/platforms/advanced/webex-calling/provisioning'
-        }
-      ]
-    }
-  ]
+    AmazonConnect,
+    RingCentral,
+    WebexCalling,
+  ],
 };
 
 export default Advanced;

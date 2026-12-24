@@ -1,35 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import Overview from '@/navigation/individual/modularized/Certifications/DevOps/Docker/overview';
+import Topics from '@/navigation/individual/modularized/Certifications/DevOps/Docker/topics';
+
 const DockerNavigation: Subpage = {
-  name: "Docker",
+  name: 'Docker',
   subpages: [
-    {
-      name: "Overview",
-      subpages: [
-        {
-          name: "What is the DCA?",
-          path: "/certifications/devops/docker/overview"
-        },
-        {
-          name: "Exam Format & Requirements",
-          path: "/certifications/devops/docker/exam-format"
-        }
-      ]
-    },
-    {
-      name: "Exam Topics",
-      subpages: [
-        {
-          name: "Containers & Images",
-          path: "/certifications/devops/docker/topics/containers"
-        },
-        {
-          name: "Orchestration Basics",
-          path: "/certifications/devops/docker/topics/orchestration"
-        }
-      ]
-    }
-  ]
+    Overview,
+    Topics,
+  ],
 };
 
 export default DockerNavigation;

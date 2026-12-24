@@ -1,61 +1,18 @@
 import type { Subpage } from '@/types/navigation';
 
+import ManagementModels from '@/navigation/individual/modularized/networking/Cloud/Basics/managementModels';
+import Provisioning from '@/navigation/individual/modularized/networking/Cloud/Basics/provisioning';
+import Monitoring from '@/navigation/individual/modularized/networking/Cloud/Basics/monitoring';
+import ChangeOps from '@/navigation/individual/modularized/networking/Cloud/Basics/changeOps';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Management Models",
-      subpages: [
-        {
-          name: "On-Prem WLC vs Cloud",
-          path: "/networking/cloud/basics/management-models/on-prem-wlc-vs-cloud"
-        },
-        {
-          name: "Licensing & Subscriptions",
-          path: "/networking/cloud/basics/management-models/licensing-and-subscriptions"
-        }
-      ]
-    },
-    {
-      name: "Provisioning",
-      subpages: [
-        {
-          name: "Claiming & Inventory",
-          path: "/networking/cloud/basics/provisioning/claiming-and-inventory"
-        },
-        {
-          name: "Templates & Profiles",
-          path: "/networking/cloud/basics/provisioning/templates-and-profiles"
-        }
-      ]
-    },
-    {
-      name: "Monitoring",
-      subpages: [
-        {
-          name: "Dashboards & Alerts",
-          path: "/networking/cloud/basics/monitoring/dashboards-and-alerts"
-        },
-        {
-          name: "Health & Telemetry",
-          path: "/networking/cloud/basics/monitoring/health-and-telemetry"
-        }
-      ]
-    },
-    {
-      name: "Change Ops",
-      subpages: [
-        {
-          name: "Firmware & Staging",
-          path: "/networking/cloud/basics/change-ops/firmware-and-staging"
-        },
-        {
-          name: "Rollback & Audit",
-          path: "/networking/cloud/basics/change-ops/rollback-and-audit"
-        }
-      ]
-    }
-  ]
+    ManagementModels,
+    Provisioning,
+    Monitoring,
+    ChangeOps,
+  ],
 };
 
 export default Basics;

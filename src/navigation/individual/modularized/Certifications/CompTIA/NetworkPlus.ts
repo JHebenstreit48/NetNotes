@@ -1,35 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import Overview from '@/navigation/individual/modularized/Certifications/CompTIA/NetworkPlus/overview';
+import Domains from '@/navigation/individual/modularized/Certifications/CompTIA/NetworkPlus/domains';
+
 const NetworkPlusNavigation: Subpage = {
-  name: "CompTIA Network+",
+  name: 'CompTIA Network+',
   subpages: [
-    {
-      name: "Overview",
-      subpages: [
-        {
-          name: "What is Network+?",
-          path: "/certifications/comptia/networkplus/overview"
-        },
-        {
-          name: "Why Get Network+ Certified?",
-          path: "/certifications/comptia/networkplus/why-certify"
-        }
-      ]
-    },
-    {
-      name: "Exam Domains",
-      subpages: [
-        {
-          name: "Networking Concepts",
-          path: "/certifications/comptia/networkplus/domains/concepts"
-        },
-        {
-          name: "Infrastructure & Operations",
-          path: "/certifications/comptia/networkplus/domains/infrastructure"
-        }
-      ]
-    }
-  ]
+    Overview,
+    Domains,
+  ],
 };
 
 export default NetworkPlusNavigation;

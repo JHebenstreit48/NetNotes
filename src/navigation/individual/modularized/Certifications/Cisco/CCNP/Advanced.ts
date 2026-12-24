@@ -1,61 +1,18 @@
 import type { Subpage } from '@/types/navigation';
 
+import ConcentrationExams from '@/navigation/individual/modularized/Certifications/Cisco/CCNP/Advanced/concentrationExams';
+import PracticeAndLabs from '@/navigation/individual/modularized/Certifications/Cisco/CCNP/Advanced/practiceAndLabs';
+import MockExams from '@/navigation/individual/modularized/Certifications/Cisco/CCNP/Advanced/mockExams';
+import Resources from '@/navigation/individual/modularized/Certifications/Cisco/CCNP/Advanced/resources';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Concentration Exams",
-      subpages: [
-        {
-          name: "Exam Options",
-          path: "/certifications/cisco/ccnp/advanced/concentration-exams/exam-options"
-        },
-        {
-          name: "Recommended Paths",
-          path: "/certifications/cisco/ccnp/advanced/concentration-exams/recommended-paths"
-        }
-      ]
-    },
-    {
-      name: "Practice & Labs",
-      subpages: [
-        {
-          name: "Labs & Practice",
-          path: "/certifications/cisco/ccnp/advanced/practice-and-labs/labs-and-practice"
-        },
-        {
-          name: "PBQs & Scenarios",
-          path: "/certifications/cisco/ccnp/advanced/practice-and-labs/pbqs-and-scenarios"
-        }
-      ]
-    },
-    {
-      name: "Mock Exams",
-      subpages: [
-        {
-          name: "Timed Mock",
-          path: "/certifications/cisco/ccnp/advanced/mock-exams/timed-mock"
-        },
-        {
-          name: "Review & Analytics",
-          path: "/certifications/cisco/ccnp/advanced/mock-exams/review-and-analytics"
-        }
-      ]
-    },
-    {
-      name: "Resources",
-      subpages: [
-        {
-          name: "Books & Courses",
-          path: "/certifications/cisco/ccnp/advanced/resources/books-and-courses"
-        },
-        {
-          name: "Official Docs & Blueprints",
-          path: "/certifications/cisco/ccnp/advanced/resources/official-docs-and-blueprints"
-        }
-      ]
-    }
-  ]
+    ConcentrationExams,
+    PracticeAndLabs,
+    MockExams,
+    Resources,
+  ],
 };
 
 export default Advanced;
