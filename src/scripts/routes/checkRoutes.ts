@@ -6,9 +6,9 @@ import type { Subpage } from '@/types/navigation';
 import { readText } from '@/scripts/shared/utils/fs';
 import { inScope } from '@/scripts/shared/utils/scope';
 import { flattenNav } from '@/scripts/shared/model/flattenNav';
-import { derive } from '@/scripts/shared/model/derive';
 import { checkLinks, type LinkStatus } from '@/scripts/shared/model/linkStatus';
 import { allRouteFiles, buildRouteIndex } from '@/scripts/shared/index/routeIndex';
+import { locateLinks } from '@/scripts/pages/pageFile';
 import { makeChainFinder, relRoute } from '@/scripts/shared/index/routeChain';
 
 export type RouteCheck = {
@@ -30,7 +30,8 @@ function emptyFiles(within?: string): string[] {
 
 /** Check every menu link in scope, then follow its route file up to index.tsx */
 export function checkRoutes(within?: string): RouteCheck {
-  const all = flattenNav(pages as unknown as Subpage[]).map((leaf) => derive(leaf));
+  const routes = buildRouteIndex();
+  const all = locateLinks(flattenNav(pages as unknown as Subpage[]), routes);
 
   // Which menu group each link in scope belongs to
   const groupOf = new Map(
@@ -39,7 +40,7 @@ export function checkRoutes(within?: string): RouteCheck {
       .map((d) => [d.urlPath, path.posix.dirname(d.markdownFilePath)])
   );
 
-  const links = checkLinks(all, buildRouteIndex()).filter((l) => groupOf.has(l.urlPath));
+  const links = checkLinks(all, routes).filter((l) => groupOf.has(l.urlPath));
 
   const groupsInFile = new Map<string, Set<string>>();
   for (const { routeFile, urlPath } of links) {

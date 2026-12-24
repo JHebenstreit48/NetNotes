@@ -1,6 +1,8 @@
 import path from 'node:path';
 
 import { exists, readText } from '@/scripts/shared/utils/fs';
+import { config } from '@/scripts/shared/config';
+import { pageAliases } from '@/scripts/pages/pageAliases';
 import type { derive } from '@/scripts/shared/model/derive';
 import type { IndexedRoute } from '@/scripts/shared/index/routeIndex';
 
@@ -35,7 +37,10 @@ export function checkLinks(links: Derived[], routes: Map<string, IndexedRoute>):
   }
 
   return links.map((link) => {
-    const { urlPath, sectionCrumb, topicCrumb, pageFsPath } = link;
+    const { urlPath, sectionCrumb, topicCrumb } = link;
+    const alias = pageAliases[urlPath];
+    const pageFsPath = alias ? path.join(process.cwd(), config.pagesRoot, alias) : link.pageFsPath;
+
     const route = routes.get(urlPath);
     const old = route ? undefined : oldRoutes.get(looseKey(pageFsPath));
     const routeFile = (route ?? old)?.routeFile ?? null;

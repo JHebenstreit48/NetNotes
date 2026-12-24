@@ -2,6 +2,9 @@ export const config = {
   // Where the page files live
   pagesRoot: 'src/pages/mainTabs',
 
+  // List of finished notes, published by the back end repo
+  notesList: 'https://raw.githubusercontent.com/JHebenstreit48/NetNotes-API/main/sitemap.json',
+
   // Main tab name in the menu -> folder name on disk
   // prettier-ignore
   sectionNameMap: {
@@ -27,7 +30,7 @@ export const config = {
   topicFsPrefixMap: {} as Record<string, string[]>,
 
   // Generic page names get their group added to the page title,
-  // for example "Fundamentals: Introduction"
+  // for example "Fundamentals - Introduction"
   genericLeafNames: new Set([
     'Introduction',
     'Overview',

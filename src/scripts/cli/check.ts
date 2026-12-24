@@ -1,5 +1,6 @@
 import { parseArgs } from '@/scripts/shared/args';
 import { checkNav } from '@/scripts/navigation/checkNav';
+import { checkPages } from '@/scripts/pages/checkPages';
 import { checkRoutes } from '@/scripts/routes/checkRoutes';
 import type { Status } from '@/scripts/shared/model/linkStatus';
 
@@ -35,6 +36,15 @@ async function printNav(within?: string) {
   list('Not in the menu yet (nothing imports it)', nav.unused);
 }
 
+function printPages(within?: string) {
+  const { total, empty, noRoute } = checkPages(within);
+
+  console.log('\nPAGES');
+  console.log(`  ${total} page files`);
+  list('Empty', empty);
+  list('No route opens these yet', noRoute);
+}
+
 function printRoutes({ links, chains, breaks, mixed, empty }: ReturnType<typeof checkRoutes>) {
   const open = links.filter((l) => l.status === 'opens').length;
 
@@ -65,6 +75,7 @@ async function main() {
   if (!routes.links.length) return console.log('\nNothing matches that. Check the spelling.');
 
   await printNav(within);
+  printPages(within);
   printRoutes(routes);
 }
 

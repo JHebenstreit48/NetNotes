@@ -23,7 +23,7 @@
     "gen:nav": "tsx -r tsconfig-paths/register src/scripts/navigation/gen-nav.ts",
     "gen:all": "tsx -r tsconfig-paths/register src/scripts/cli/gen-all.ts",
     "gen:pages": "tsx -r tsconfig-paths/register src/scripts/pages/gen-pages.ts",
-    "gen:pages:all": "tsx -r tsconfig-paths/register src/scripts/pages/gen-pages.ts",
+    "gen:pages:dry": "tsx -r tsconfig-paths/register src/scripts/pages/gen-pages.ts --dry-run",
     "gen:routes": "tsx -r tsconfig-paths/register src/scripts/routes/gen-routes.ts",
     "gen:routes:all": "tsx -r tsconfig-paths/register src/scripts/routes/gen-routes.ts",
     "gen:stitch": "tsx -r tsconfig-paths/register src/scripts/routes/gen-stitch.ts",
